@@ -21,3 +21,8 @@ package/
 *.zip
 dist/
 build/
+
+# Secrets / local environment
+.env
+.env.*
+!.env.example
